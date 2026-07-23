@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+packages/
+publish/
+*.log
+*.mdf
+*.ldf
+.vscode/
+.idea/

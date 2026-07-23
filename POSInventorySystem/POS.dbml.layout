@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="POS">
+  <DataContextMoniker Name="/POSDataContext" />
+  <nestedChildShapes>
+    <classShape Id="6ec3e6df-8e16-4e25-ab92-ecf3f4fe7a51" absoluteBounds="0.5, 2.5, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/POSDataContext/QTYRATE" />
+      <nestedChildShapes>
+        <elementListCompartment Id="f3f7497c-ba11-4715-bf57-728f5fdf95aa" absoluteBounds="0.51500000000000012, 2.96, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3de55b8e-0c09-45b7-a48d-368b46008021" absoluteBounds="1.5, 4, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/POSDataContext/Product" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3b3b4533-b6c7-4275-a1a3-dcdd39558bac" absoluteBounds="1.5150000000000001, 4.46, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="b9c47e46-6948-4dc6-89c0-404be467d3e9" absoluteBounds="4.5, 1.875, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/POSDataContext/tblDetail" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cad5c18b-b50f-4429-a064-1246483e7b2d" absoluteBounds="4.515, 2.335, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bb003695-5f6c-4d44-84a4-2f2b8a94f477" absoluteBounds="5.125, 5.625, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/POSDataContext/tblMain" />
+      <nestedChildShapes>
+        <elementListCompartment Id="93399e00-ab9a-4af2-b544-ecf931c42f9d" absoluteBounds="5.14, 6.085, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="33f4cf63-2e61-43a1-b765-d531d2b676a5" absoluteBounds="3.625, 0.5, 2, 1.1939925130208333">
+      <DataClassMoniker Name="/POSDataContext/Category" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1d794ee4-797c-4782-8a7e-0dce4df58319" absoluteBounds="3.64, 0.96, 1.9700000000000002, 0.63399251302083326" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="65149a0b-13de-4dba-bbc4-a39a6e589b01" absoluteBounds="3.75, 4.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/POSDataContext/Supplier" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7381f883-2f4e-4cdc-ad01-958897ee351f" absoluteBounds="3.7649999999999997, 4.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d09350c8-59fb-4af6-a575-2dfe51f57760" absoluteBounds="0.5, 0.5, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/POSDataContext/Customer" />
+      <nestedChildShapes>
+        <elementListCompartment Id="5388a2c6-978a-4334-b9cd-c7323e21f6a5" absoluteBounds="0.515, 0.96, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7951b221-187f-495f-9624-c62b84e94109" absoluteBounds="3.25, 2.875, 2, 1.7708968098958331">
+      <DataClassMoniker Name="/POSDataContext/Sale" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e62c8738-45cc-43f3-9402-e18c52dd8948" absoluteBounds="3.265, 3.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

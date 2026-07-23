@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="POS" Class="POSDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-7091C5B;Initial Catalog=POS;Integrated Security=True;Pooling=False;Encrypt=True;Trust Server Certificate=True" SettingsObjectName="POSInventorySystem.Properties.Settings" SettingsPropertyName="POSConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.QTYRATE" Member="QTYRATEs">
+    <Type Name="QTYRATE">
+      <Column Name="qtyID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="productname" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="qty" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="productID" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="dMainID" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Product" Member="Products">
+    <Type Name="Product">
+      <Column Name="proID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="pName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="pBarcode" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="pCost" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="pPrice" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="pImage" Type="System.Data.Linq.Binary" DbType="Image" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="pCatID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tblDetails" Member="tblDetails">
+    <Type Name="tblDetail">
+      <Column Name="detailsID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="dMainID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="productID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="qty" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="price" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="amount" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="cost" Type="System.Double" DbType="Float" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.tblMain" Member="tblMains">
+    <Type Name="tblMain">
+      <Column Name="MainID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="mdate" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="mType" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="mSupCusID" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Category" Member="Categories">
+    <Type Name="Category">
+      <Column Name="catID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="catName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Supplier" Member="Suppliers">
+    <Type Name="Supplier">
+      <Column Name="supID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="supName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="supPhone" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="supEmail" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Customer" Member="Customers">
+    <Type Name="Customer">
+      <Column Name="cusID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="cusName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="cusPhone" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="cusEmail" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Sales" Member="Sales">
+    <Type Name="Sale">
+      <Column Name="salid" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="customer" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="salAmount" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="saldate" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="productid" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>
